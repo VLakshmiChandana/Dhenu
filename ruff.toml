@@ -1,0 +1,31 @@
+# Top-level lint configuration for the whole repository.
+#
+# `backend/pyproject.toml` keeps its own copy because the backend package is
+# also built and linted in isolation inside the Docker image.  Without a root
+# config, ruff falls back to whatever its built-in defaults happen to be,
+# which differs between ruff releases - so the ruleset is pinned here and the
+# CI gate runs `ruff check .` from the repository root.
+line-length = 100
+target-version = "py311"
+
+[lint]
+select = [
+  "E",    # pycodestyle errors
+  "F",    # pyflakes
+  "I",    # import sorting
+  "UP",   # pyupgrade
+  "B",    # bugbear
+  "SIM",  # simplify
+  "C4",   # comprehensions
+]
+ignore = [
+  "B008",   # FastAPI Depends() in defaults is the documented idiom
+  "E501",   # line length is handled by the formatter, not the linter
+]
+
+[lint.per-file-ignores]
+# Training modules must set up sys.path / env before importing the app package.
+"backend/app/ml/training/*" = ["E402"]
+# Standalone data-prep scripts do the same: they bootstrap sys.path and parse
+# argv before importing `app.*`, so E402 is expected there.
+"scripts/*" = ["E402"]

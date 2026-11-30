@@ -1,0 +1,5 @@
+ed9c2993dd679ecea24e9728b2171cc34d60681f4b321dd00921af61d3f3d2ab  dhenu-release.zip
+# size: 50676927 bytes
+# built: 2026-10-26  (dhenu v1.0.0 - release build)
+# verify (macOS/Linux): shasum -a 256 -c RELEASE_SHA256.txt
+# verify (Windows PowerShell): Get-FileHash dhenu-release.zip -Algorithm SHA256

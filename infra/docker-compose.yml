@@ -1,0 +1,86 @@
+name: dhenu
+
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: dhenu
+      POSTGRES_PASSWORD: dhenu
+      POSTGRES_DB: dhenu
+    ports: ["5432:5432"]
+    volumes: ["pgdata:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U dhenu -d dhenu"]
+      interval: 5s
+      retries: 10
+
+  redis:
+    image: redis:7-alpine
+    ports: ["6379:6379"]
+    command: ["redis-server", "--appendonly", "yes", "--maxmemory", "512mb", "--maxmemory-policy", "allkeys-lru"]
+    volumes: ["redisdata:/data"]
+
+  minio:
+    image: minio/minio:latest
+    command: ["server", "/data", "--console-address", ":9001"]
+    environment:
+      MINIO_ROOT_USER: minioadmin
+      MINIO_ROOT_PASSWORD: minioadmin
+    ports: ["9000:9000", "9001:9001"]
+    volumes: ["miniodata:/data"]
+
+  api:
+    build:
+      context: ../backend
+      dockerfile: Dockerfile
+    env_file: ["../backend/.env"]
+    environment:
+      POSTGRES_DSN: postgresql+asyncpg://dhenu:dhenu@db:5432/dhenu
+      REDIS_URL: redis://redis:6379/0
+      MINIO_ENDPOINT: minio:9000
+    ports: ["8000:8000"]
+    depends_on:
+      db: {condition: service_healthy}
+      redis: {condition: service_started}
+    volumes: ["../backend/artifacts:/app/artifacts"]
+
+  worker:
+    build:
+      context: ../backend
+      dockerfile: Dockerfile
+    command: ["celery", "-A", "app.workers.celery_app.celery_app", "worker", "-Q", "geo,batch,notify", "--loglevel=info", "--concurrency=2"]
+    env_file: ["../backend/.env"]
+    environment:
+      POSTGRES_DSN: postgresql+asyncpg://dhenu:dhenu@db:5432/dhenu
+      REDIS_URL: redis://redis:6379/0
+    depends_on: [db, redis]
+    volumes: ["../backend/artifacts:/app/artifacts"]
+
+  beat:
+    build:
+      context: ../backend
+      dockerfile: Dockerfile
+    command: ["celery", "-A", "app.workers.celery_app.celery_app", "beat", "--loglevel=info"]
+    env_file: ["../backend/.env"]
+    environment:
+      REDIS_URL: redis://redis:6379/0
+    depends_on: [redis]
+
+  frontend:
+    build:
+      context: ../frontend
+      dockerfile: Dockerfile
+    ports: ["5173:80"]
+    depends_on: [api]
+
+  nginx:
+    image: nginx:1.27-alpine
+    ports: ["8080:80"]
+    volumes:
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    depends_on: [api, frontend]
+
+volumes:
+  pgdata:
+  redisdata:
+  miniodata:

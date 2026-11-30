@@ -1,0 +1,133 @@
+{
+  "field": {
+    "lon": 75.94842,
+    "lat": 12.33301
+  },
+  "window": {
+    "start": "2026-07-01",
+    "end": "2026-10-31"
+  },
+  "n_observations": 11,
+  "ndvi": {
+    "min": 0.2513,
+    "max": 0.5474,
+    "mean": 0.4739
+  },
+  "evi": {
+    "min": 0.5167,
+    "max": 0.8526,
+    "mean": 0.6352
+  },
+  "series": [
+    {
+      "date": "2026-10-12",
+      "ndvi": 0.5017,
+      "evi": 0.5495,
+      "cloud_pct": 0.0,
+      "valid_pixels": 2970,
+      "source": "sentinel-2-l2a",
+      "scene": "2026-10-12 g0",
+      "tile": "43/P/FP"
+    },
+    {
+      "date": "2026-10-07",
+      "ndvi": 0.3797,
+      "evi": 0.5167,
+      "cloud_pct": 47.9,
+      "valid_pixels": 782,
+      "source": "sentinel-2-l2a",
+      "scene": "2026-10-07 g0",
+      "tile": "43/P/FP"
+    },
+    {
+      "date": "2026-10-02",
+      "ndvi": 0.4424,
+      "evi": 0.7029,
+      "cloud_pct": 14.68,
+      "valid_pixels": 2477,
+      "source": "sentinel-2-l2a",
+      "scene": "2026-10-02 g0",
+      "tile": "43/P/FP"
+    },
+    {
+      "date": "2026-09-27",
+      "ndvi": 0.5201,
+      "evi": 0.5484,
+      "cloud_pct": 0.0,
+      "valid_pixels": 2970,
+      "source": "sentinel-2-l2a",
+      "scene": "2026-09-27 g0",
+      "tile": "43/P/FP"
+    },
+    {
+      "date": "2026-09-19",
+      "ndvi": 0.4944,
+      "evi": 0.5657,
+      "cloud_pct": 0.0,
+      "valid_pixels": 2970,
+      "source": "sentinel-2-l2a",
+      "scene": "2026-09-19 g1",
+      "tile": "43/P/FP"
+    },
+    {
+      "date": "2026-09-12",
+      "ndvi": 0.535,
+      "evi": 0.6056,
+      "cloud_pct": 0.0,
+      "valid_pixels": 2970,
+      "source": "sentinel-2-l2a",
+      "scene": "2026-09-12 g0",
+      "tile": "43/P/FP"
+    },
+    {
+      "date": "2026-08-30",
+      "ndvi": 0.5396,
+      "evi": 0.6899,
+      "cloud_pct": 46.68,
+      "valid_pixels": 1602,
+      "source": "sentinel-2-l2a",
+      "scene": "2026-08-30 g1",
+      "tile": "43/P/FP"
+    },
+    {
+      "date": "2026-08-18",
+      "ndvi": 0.2513,
+      "evi": 0.5696,
+      "cloud_pct": 90.12,
+      "valid_pixels": 299,
+      "source": "sentinel-2-l2a",
+      "scene": "2026-08-18 g0",
+      "tile": "43/P/FP"
+    },
+    {
+      "date": "2026-08-08",
+      "ndvi": 0.4694,
+      "evi": 0.7169,
+      "cloud_pct": 0.0,
+      "valid_pixels": 2970,
+      "source": "sentinel-2-l2a",
+      "scene": "2026-08-08 g0",
+      "tile": "43/P/FP"
+    },
+    {
+      "date": "2026-07-14",
+      "ndvi": 0.5324,
+      "evi": 0.6693,
+      "cloud_pct": 0.0,
+      "valid_pixels": 2970,
+      "source": "sentinel-2-l2a",
+      "scene": "2026-07-14 g0",
+      "tile": "43/P/FP"
+    },
+    {
+      "date": "2026-07-09",
+      "ndvi": 0.5474,
+      "evi": 0.8526,
+      "cloud_pct": 21.09,
+      "valid_pixels": 2088,
+      "source": "sentinel-2-l2a",
+      "scene": "2026-07-09 g0",
+      "tile": "43/P/FP"
+    }
+  ]
+}

@@ -1,0 +1,271 @@
+{
+  "encoder": "lsa",
+  "class": "LSAEncoder",
+  "evaluation": {
+    "encoder": "lsa-256",
+    "bm25/golden": {
+      "hit@1": 0.8,
+      "hit@5": 0.925,
+      "mrr@5": 0.8467,
+      "ndcg@5": 0.7134,
+      "n_queries": 40
+    },
+    "bm25/paraphrase": {
+      "hit@1": 0.3333,
+      "hit@5": 0.6667,
+      "mrr@5": 0.4722,
+      "ndcg@5": 0.368,
+      "n_queries": 6
+    },
+    "dense/golden": {
+      "hit@1": 0.775,
+      "hit@5": 0.85,
+      "mrr@5": 0.805,
+      "ndcg@5": 0.6413,
+      "n_queries": 40
+    },
+    "dense/paraphrase": {
+      "hit@1": 0.3333,
+      "hit@5": 0.5,
+      "mrr@5": 0.3889,
+      "ndcg@5": 0.3478,
+      "n_queries": 6
+    },
+    "hybrid/golden": {
+      "hit@1": 0.775,
+      "hit@5": 0.9,
+      "mrr@5": 0.8225,
+      "ndcg@5": 0.675,
+      "n_queries": 40
+    },
+    "hybrid/paraphrase": {
+      "hit@1": 0.1667,
+      "hit@5": 0.8333,
+      "mrr@5": 0.4222,
+      "ndcg@5": 0.3869,
+      "n_queries": 6
+    }
+  },
+  "weight_sweep": [
+    {
+      "encoder": "lsa",
+      "lexical_weight": 1.0,
+      "dense_weight": 0.0,
+      "golden_mrr": 0.8467,
+      "golden_hit@1": 0.8,
+      "golden_hit@5": 0.925,
+      "paraphrase_mrr": 0.4722,
+      "paraphrase_hit@1": 0.3333,
+      "combined_score": 0.7156
+    },
+    {
+      "encoder": "lsa",
+      "lexical_weight": 0.75,
+      "dense_weight": 0.0,
+      "golden_mrr": 0.8467,
+      "golden_hit@1": 0.8,
+      "golden_hit@5": 0.925,
+      "paraphrase_mrr": 0.4722,
+      "paraphrase_hit@1": 0.3333,
+      "combined_score": 0.7156
+    },
+    {
+      "encoder": "lsa",
+      "lexical_weight": 0.5,
+      "dense_weight": 0.0,
+      "golden_mrr": 0.8467,
+      "golden_hit@1": 0.8,
+      "golden_hit@5": 0.925,
+      "paraphrase_mrr": 0.4722,
+      "paraphrase_hit@1": 0.3333,
+      "combined_score": 0.7156
+    },
+    {
+      "encoder": "lsa",
+      "lexical_weight": 0.25,
+      "dense_weight": 0.0,
+      "golden_mrr": 0.8467,
+      "golden_hit@1": 0.8,
+      "golden_hit@5": 0.925,
+      "paraphrase_mrr": 0.4722,
+      "paraphrase_hit@1": 0.3333,
+      "combined_score": 0.7156
+    },
+    {
+      "encoder": "lsa",
+      "lexical_weight": 1.0,
+      "dense_weight": 0.25,
+      "golden_mrr": 0.83,
+      "golden_hit@1": 0.775,
+      "golden_hit@5": 0.9,
+      "paraphrase_mrr": 0.4917,
+      "paraphrase_hit@1": 0.3333,
+      "combined_score": 0.7116
+    },
+    {
+      "encoder": "lsa",
+      "lexical_weight": 0.75,
+      "dense_weight": 0.5,
+      "golden_mrr": 0.8238,
+      "golden_hit@1": 0.775,
+      "golden_hit@5": 0.9,
+      "paraphrase_mrr": 0.4222,
+      "paraphrase_hit@1": 0.1667,
+      "combined_score": 0.6832
+    },
+    {
+      "encoder": "lsa",
+      "lexical_weight": 1.0,
+      "dense_weight": 0.75,
+      "golden_mrr": 0.8225,
+      "golden_hit@1": 0.775,
+      "golden_hit@5": 0.9,
+      "paraphrase_mrr": 0.4222,
+      "paraphrase_hit@1": 0.1667,
+      "combined_score": 0.6824
+    },
+    {
+      "encoder": "lsa",
+      "lexical_weight": 1.0,
+      "dense_weight": 1.0,
+      "golden_mrr": 0.8225,
+      "golden_hit@1": 0.775,
+      "golden_hit@5": 0.9,
+      "paraphrase_mrr": 0.4222,
+      "paraphrase_hit@1": 0.1667,
+      "combined_score": 0.6824
+    },
+    {
+      "encoder": "lsa",
+      "lexical_weight": 0.75,
+      "dense_weight": 0.25,
+      "golden_mrr": 0.83,
+      "golden_hit@1": 0.775,
+      "golden_hit@5": 0.9,
+      "paraphrase_mrr": 0.4083,
+      "paraphrase_hit@1": 0.1667,
+      "combined_score": 0.6824
+    },
+    {
+      "encoder": "lsa",
+      "lexical_weight": 0.75,
+      "dense_weight": 0.75,
+      "golden_mrr": 0.8225,
+      "golden_hit@1": 0.775,
+      "golden_hit@5": 0.9,
+      "paraphrase_mrr": 0.4222,
+      "paraphrase_hit@1": 0.1667,
+      "combined_score": 0.6824
+    },
+    {
+      "encoder": "lsa",
+      "lexical_weight": 0.5,
+      "dense_weight": 0.5,
+      "golden_mrr": 0.8225,
+      "golden_hit@1": 0.775,
+      "golden_hit@5": 0.9,
+      "paraphrase_mrr": 0.4222,
+      "paraphrase_hit@1": 0.1667,
+      "combined_score": 0.6824
+    },
+    {
+      "encoder": "lsa",
+      "lexical_weight": 0.25,
+      "dense_weight": 0.25,
+      "golden_mrr": 0.8225,
+      "golden_hit@1": 0.775,
+      "golden_hit@5": 0.9,
+      "paraphrase_mrr": 0.4222,
+      "paraphrase_hit@1": 0.1667,
+      "combined_score": 0.6824
+    },
+    {
+      "encoder": "lsa",
+      "lexical_weight": 1.0,
+      "dense_weight": 0.5,
+      "golden_mrr": 0.8258,
+      "golden_hit@1": 0.775,
+      "golden_hit@5": 0.9,
+      "paraphrase_mrr": 0.4083,
+      "paraphrase_hit@1": 0.1667,
+      "combined_score": 0.6797
+    },
+    {
+      "encoder": "lsa",
+      "lexical_weight": 0.5,
+      "dense_weight": 0.25,
+      "golden_mrr": 0.8258,
+      "golden_hit@1": 0.775,
+      "golden_hit@5": 0.9,
+      "paraphrase_mrr": 0.4083,
+      "paraphrase_hit@1": 0.1667,
+      "combined_score": 0.6797
+    },
+    {
+      "encoder": "lsa",
+      "lexical_weight": 0.5,
+      "dense_weight": 0.75,
+      "golden_mrr": 0.8113,
+      "golden_hit@1": 0.75,
+      "golden_hit@5": 0.9,
+      "paraphrase_mrr": 0.4222,
+      "paraphrase_hit@1": 0.1667,
+      "combined_score": 0.6751
+    },
+    {
+      "encoder": "lsa",
+      "lexical_weight": 0.5,
+      "dense_weight": 1.0,
+      "golden_mrr": 0.8225,
+      "golden_hit@1": 0.775,
+      "golden_hit@5": 0.925,
+      "paraphrase_mrr": 0.3889,
+      "paraphrase_hit@1": 0.1667,
+      "combined_score": 0.6707
+    },
+    {
+      "encoder": "lsa",
+      "lexical_weight": 0.25,
+      "dense_weight": 0.5,
+      "golden_mrr": 0.8225,
+      "golden_hit@1": 0.775,
+      "golden_hit@5": 0.925,
+      "paraphrase_mrr": 0.3889,
+      "paraphrase_hit@1": 0.1667,
+      "combined_score": 0.6707
+    },
+    {
+      "encoder": "lsa",
+      "lexical_weight": 0.75,
+      "dense_weight": 1.0,
+      "golden_mrr": 0.7987,
+      "golden_hit@1": 0.725,
+      "golden_hit@5": 0.9,
+      "paraphrase_mrr": 0.4222,
+      "paraphrase_hit@1": 0.1667,
+      "combined_score": 0.6669
+    },
+    {
+      "encoder": "lsa",
+      "lexical_weight": 0.25,
+      "dense_weight": 0.75,
+      "golden_mrr": 0.8225,
+      "golden_hit@1": 0.775,
+      "golden_hit@5": 0.925,
+      "paraphrase_mrr": 0.3611,
+      "paraphrase_hit@1": 0.1667,
+      "combined_score": 0.661
+    },
+    {
+      "encoder": "lsa",
+      "lexical_weight": 0.25,
+      "dense_weight": 1.0,
+      "golden_mrr": 0.8225,
+      "golden_hit@1": 0.775,
+      "golden_hit@5": 0.925,
+      "paraphrase_mrr": 0.3472,
+      "paraphrase_hit@1": 0.1667,
+      "combined_score": 0.6561
+    }
+  ]
+}

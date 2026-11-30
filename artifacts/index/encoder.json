@@ -1,0 +1,4 @@
+{
+  "kind": "sentence-transformers",
+  "model_name": "all-MiniLM-L6-v2"
+}

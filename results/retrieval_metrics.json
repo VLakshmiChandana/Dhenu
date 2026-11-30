@@ -1,0 +1,384 @@
+{
+  "recall@5": 0.1386,
+  "mrr@5": 0.8467,
+  "ndcg@5": 0.7134,
+  "hit@1": 0.8,
+  "hit@5": 0.925,
+  "n_queries": 40,
+  "per_query": [
+    {
+      "question": "My rice crop has brown spots on the leaves, what should I spray?",
+      "term": "brown spot",
+      "category": "disease",
+      "relevant_total": 25,
+      "retrieved_top1": "agritech.tnau.ac.in__crop_protection__rice_diseases__rice_12.html#0",
+      "hit@1": 0.0,
+      "hit@5": 1.0
+    },
+    {
+      "question": "How do I control blast disease in paddy?",
+      "term": "blast",
+      "category": "disease",
+      "relevant_total": 13,
+      "retrieved_top1": "agritech.tnau.ac.in__crop_protection__crop_prot_biocontrol%20control_agents.html#5",
+      "hit@1": 1.0,
+      "hit@5": 1.0
+    },
+    {
+      "question": "What is the recommended fungicide dose for sheath blight in rice?",
+      "term": "sheath blight",
+      "category": "disease",
+      "relevant_total": 5,
+      "retrieved_top1": "agritech.tnau.ac.in__agriculture__millets_maize_morphological_description.html#1",
+      "hit@1": 1.0,
+      "hit@5": 1.0
+    },
+    {
+      "question": "Leaves of my tomato plant are turning yellow from the bottom, what disease is this?",
+      "term": "wilt",
+      "category": "disease",
+      "relevant_total": 69,
+      "retrieved_top1": "agritech.tnau.ac.in__crop_protection__sugarcane_diseases__sugarcane_d1.html#0",
+      "hit@1": 0.0,
+      "hit@5": 1.0
+    },
+    {
+      "question": "How do I control downy mildew in grape?",
+      "term": "downy mildew",
+      "category": "disease",
+      "relevant_total": 18,
+      "retrieved_top1": "agritech.tnau.ac.in__crop_protection__maize_disease_new__maize_1.html#0",
+      "hit@1": 1.0,
+      "hit@5": 1.0
+    },
+    {
+      "question": "What spray is recommended for powdery mildew in chilli?",
+      "term": "powdery mildew",
+      "category": "disease",
+      "relevant_total": 11,
+      "retrieved_top1": "agritech.tnau.ac.in__crop_protection__safflower_diseases__safflower_d3.html#0",
+      "hit@1": 1.0,
+      "hit@5": 1.0
+    },
+    {
+      "question": "I see brown rust pustules on wheat leaves, what to do?",
+      "term": "rust",
+      "category": "disease",
+      "relevant_total": 51,
+      "retrieved_top1": "agritech.tnau.ac.in__crop_protection__wheat__crop_prot_crop%20diseases_cereals_wheat_2.html#0",
+      "hit@1": 1.0,
+      "hit@5": 1.0
+    },
+    {
+      "question": "My groundnut crop has leaf spot disease, suggest a management measure",
+      "term": "leaf spot",
+      "category": "disease",
+      "relevant_total": 30,
+      "retrieved_top1": "agritech.tnau.ac.in__crop_protection__crop_prot_biocontrol%20control_introduction.html#35",
+      "hit@1": 1.0,
+      "hit@5": 1.0
+    },
+    {
+      "question": "How much mancozeb should I mix per litre for leaf spot?",
+      "term": "mancozeb",
+      "category": "disease",
+      "relevant_total": 63,
+      "retrieved_top1": "agritech.tnau.ac.in__crop_protection__crop_prot_postharvest_mango_1.html#1",
+      "hit@1": 1.0,
+      "hit@5": 1.0
+    },
+    {
+      "question": "What is the dose of carbendazim for anthracnose control?",
+      "term": "carbendazim",
+      "category": "disease",
+      "relevant_total": 99,
+      "retrieved_top1": "agritech.tnau.ac.in__crop_protection__crop_prot_postharvest_mango_1.html#5",
+      "hit@1": 1.0,
+      "hit@5": 1.0
+    },
+    {
+      "question": "Tell me about trichoderma viride as a biocontrol agent",
+      "term": "trichoderma",
+      "category": "disease",
+      "relevant_total": 43,
+      "retrieved_top1": "agritech.tnau.ac.in__crop_protection__crop_prot_biocontrol%20control_introduction.html#50",
+      "hit@1": 1.0,
+      "hit@5": 1.0
+    },
+    {
+      "question": "When should I spray copper sulphate in my tomato field?",
+      "term": "copper sulphate",
+      "category": "disease",
+      "relevant_total": 11,
+      "retrieved_top1": "www.agritech.tnau.ac.in__agriculture__plant_nutri__rice_copper.html#0",
+      "hit@1": 1.0,
+      "hit@5": 1.0
+    },
+    {
+      "question": "How do I apply neem oil to control insect pests?",
+      "term": "neem",
+      "category": "disease",
+      "relevant_total": 38,
+      "retrieved_top1": "agritech.tnau.ac.in__crop_protection__crop_prot_biocontrol%20control_introduction.html#37",
+      "hit@1": 1.0,
+      "hit@5": 1.0
+    },
+    {
+      "question": "What are the symptoms of tomato mosaic virus?",
+      "term": "mosaic",
+      "category": "disease",
+      "relevant_total": 27,
+      "retrieved_top1": "agritech.tnau.ac.in__crop_protection__sunflower_disease__sunflower_d7.html#0",
+      "hit@1": 1.0,
+      "hit@5": 1.0
+    },
+    {
+      "question": "Recommended spacing for rice transplanting",
+      "term": "spacing",
+      "category": "agronomy",
+      "relevant_total": 100,
+      "retrieved_top1": "agritech.tnau.ac.in__agriculture__CropProduction__Oilseeds__oilseeds_oilpalm.html#7",
+      "hit@1": 1.0,
+      "hit@5": 1.0
+    },
+    {
+      "question": "How much nitrogen and potassium do I apply for ragi per hectare?",
+      "term": "ragi",
+      "category": "agronomy",
+      "relevant_total": 43,
+      "retrieved_top1": "agritech.tnau.ac.in__agriculture__agri_nutrientmgt_fertilizers.html#6",
+      "hit@1": 0.0,
+      "hit@5": 1.0
+    },
+    {
+      "question": "What is the recommended seed treatment for groundnut?",
+      "term": "seed",
+      "category": "agronomy",
+      "relevant_total": 653,
+      "retrieved_top1": "agritech.tnau.ac.in__crop_protection__safflower_diseases__safflower_d6.html#1",
+      "hit@1": 1.0,
+      "hit@5": 1.0
+    },
+    {
+      "question": "Which variety of maize is suitable for rainfed farming in Karnataka?",
+      "term": "maize",
+      "category": "agronomy",
+      "relevant_total": 82,
+      "retrieved_top1": "agritech.tnau.ac.in__agriculture__agri_maize_rainfed_maize.html#1",
+      "hit@1": 1.0,
+      "hit@5": 1.0
+    },
+    {
+      "question": "How much gypsum should I apply to groundnut to fill calcium deficiency?",
+      "term": "gypsum",
+      "category": "agronomy",
+      "relevant_total": 27,
+      "retrieved_top1": "agritech.tnau.ac.in__agriculture__CropProduction__Oilseeds__oilseeds_gingelly.html#11",
+      "hit@1": 1.0,
+      "hit@5": 1.0
+    },
+    {
+      "question": "What is the cost of cultivation of rice per hectare?",
+      "term": "cost of cultivation",
+      "category": "agronomy",
+      "relevant_total": 35,
+      "retrieved_top1": "agritech.tnau.ac.in__ta__Agriculture__agri_costofcultivation_rice_ta.html#0",
+      "hit@1": 1.0,
+      "hit@5": 1.0
+    },
+    {
+      "question": "How do I use fertigation to improve nutrient use efficiency?",
+      "term": "fertigation",
+      "category": "agronomy",
+      "relevant_total": 2,
+      "retrieved_top1": "agritech.tnau.ac.in__agriculture__agri_nutrientmgt_tipsforbetterfertilizeruse.html#0",
+      "hit@1": 0.0,
+      "hit@5": 0.0
+    },
+    {
+      "question": "What is integrated weed management for field crops?",
+      "term": "weed",
+      "category": "agronomy",
+      "relevant_total": 297,
+      "retrieved_top1": "agritech.tnau.ac.in__ta__Agriculture__agri_weedmgt_fieldcrops_ta.html#0",
+      "hit@1": 1.0,
+      "hit@5": 1.0
+    },
+    {
+      "question": "Which weeds are harmful to crops?",
+      "term": "harmful",
+      "category": "agronomy",
+      "relevant_total": 9,
+      "retrieved_top1": "agritech.tnau.ac.in__agriculture__agri_weedmgt_harmfuleffectsofweed.html#0",
+      "hit@1": 1.0,
+      "hit@5": 1.0
+    },
+    {
+      "question": "What is the right harvesting criterion for paddy?",
+      "term": "harvest",
+      "category": "agronomy",
+      "relevant_total": 279,
+      "retrieved_top1": "agritech.tnau.ac.in__agriculture__othercrops.html#6",
+      "hit@1": 0.0,
+      "hit@5": 0.0
+    },
+    {
+      "question": "How do I improve crop yield with better agronomy?",
+      "term": "yield",
+      "category": "agronomy",
+      "relevant_total": 182,
+      "retrieved_top1": "agritech.tnau.ac.in__crop_protection__crop_prot_biocontrol%20control_introduction.html#9",
+      "hit@1": 1.0,
+      "hit@5": 1.0
+    },
+    {
+      "question": "Tell me about soil health and nutrient management",
+      "term": "soil",
+      "category": "agronomy",
+      "relevant_total": 582,
+      "retrieved_top1": "agritech.tnau.ac.in__agriculture__agri_nutrientmgt_tipsforbetterfertilizeruse.html#0",
+      "hit@1": 1.0,
+      "hit@5": 1.0
+    },
+    {
+      "question": "How much irrigation is required for ragi?",
+      "term": "irrigation",
+      "category": "agronomy",
+      "relevant_total": 208,
+      "retrieved_top1": "agritech.tnau.ac.in__agriculture__millets_miracle_processing.html#0",
+      "hit@1": 0.0,
+      "hit@5": 1.0
+    },
+    {
+      "question": "What is the crop protection advisory for the current season?",
+      "term": "crop protection",
+      "category": "advisory",
+      "relevant_total": 307,
+      "retrieved_top1": "agritech.tnau.ac.in__crop_protection__mustard_diseases__mustard_d3.html#1",
+      "hit@1": 0.0,
+      "hit@5": 1.0
+    },
+    {
+      "question": "What pesticides are registered for use in agriculture?",
+      "term": "pesticide",
+      "category": "advisory",
+      "relevant_total": 50,
+      "retrieved_top1": "agritech.tnau.ac.in__crop_protection__crop_prot_ipm_components.html#13",
+      "hit@1": 1.0,
+      "hit@5": 1.0
+    },
+    {
+      "question": "Explain the components of integrated pest management",
+      "term": "integrated pest management",
+      "category": "advisory",
+      "relevant_total": 19,
+      "retrieved_top1": "agritech.tnau.ac.in__crop_protection__crop_prot_biocontrol%20control_introduction.html#0",
+      "hit@1": 1.0,
+      "hit@5": 1.0
+    },
+    {
+      "question": "What is crop quarantine?",
+      "term": "quarantine",
+      "category": "advisory",
+      "relevant_total": 18,
+      "retrieved_top1": "agritech.tnau.ac.in__crop_protection__crop_prot_quarantine.html#0",
+      "hit@1": 1.0,
+      "hit@5": 1.0
+    },
+    {
+      "question": "How do I control nematodes in my field?",
+      "term": "nematode",
+      "category": "advisory",
+      "relevant_total": 210,
+      "retrieved_top1": "agritech.tnau.ac.in__crop_protection__crop_prot_nematode_index.html#60",
+      "hit@1": 1.0,
+      "hit@5": 1.0
+    },
+    {
+      "question": "What are the available government schemes for farmers?",
+      "term": "scheme",
+      "category": "scheme",
+      "relevant_total": 3,
+      "retrieved_top1": "agritech.tnau.ac.in__agriculture__agri_schemesandservices_deptofagri.html#0",
+      "hit@1": 1.0,
+      "hit@5": 1.0
+    },
+    {
+      "question": "Which agricultural schemes are listed for the department of agriculture?",
+      "term": "department of agriculture",
+      "category": "scheme",
+      "relevant_total": 14,
+      "retrieved_top1": "agritech.tnau.ac.in__agriculture__agri_schemesandservices_deptofagri.html#0",
+      "hit@1": 1.0,
+      "hit@5": 1.0
+    },
+    {
+      "question": "What are the major activities and application forms for farm schemes?",
+      "term": "application form",
+      "category": "scheme",
+      "relevant_total": 3,
+      "retrieved_top1": "agritech.tnau.ac.in__agriculture__agri_schemesandservices_applnform.html#0",
+      "hit@1": 1.0,
+      "hit@5": 1.0
+    },
+    {
+      "question": "How do I choose the right seed variety for the season?",
+      "term": "variety",
+      "category": "agronomy",
+      "relevant_total": 97,
+      "retrieved_top1": "agritech.tnau.ac.in__agriculture__agri_seasonandvarieties_sugarcane.html#1",
+      "hit@1": 1.0,
+      "hit@5": 1.0
+    },
+    {
+      "question": "Tell me about the different growth stages of the crop",
+      "term": "season",
+      "category": "agronomy",
+      "relevant_total": 225,
+      "retrieved_top1": "agritech.tnau.ac.in__agriculture__oilseeds_sunflower.html#8",
+      "hit@1": 0.0,
+      "hit@5": 0.0
+    },
+    {
+      "question": "What is the sowing time for soybean?",
+      "term": "soybean",
+      "category": "agronomy",
+      "relevant_total": 63,
+      "retrieved_top1": "agritech.tnau.ac.in__agriculture__agri_seasonandvarieties_soybean.html#0",
+      "hit@1": 1.0,
+      "hit@5": 1.0
+    },
+    {
+      "question": "How is green gram cultivated?",
+      "term": "green gram",
+      "category": "agronomy",
+      "relevant_total": 8,
+      "retrieved_top1": "agritech.tnau.ac.in__ta__Agriculture__agri_seasonandvarieties_greengram_ta.html#0",
+      "hit@1": 1.0,
+      "hit@5": 1.0
+    },
+    {
+      "question": "What is the cost of cultivation of groundnut?",
+      "term": "groundnut",
+      "category": "agronomy",
+      "relevant_total": 50,
+      "retrieved_top1": "agritech.tnau.ac.in__ta__Agriculture__agri_costofcultivation_groundnut_ta.html#0",
+      "hit@1": 1.0,
+      "hit@5": 1.0
+    }
+  ],
+  "ablations": {
+    "bm25": {
+      "recall@5": 0.1386,
+      "mrr@5": 0.8467
+    },
+    "dense": {
+      "recall@5": 0.0097,
+      "mrr@5": 0.15
+    },
+    "hybrid": {
+      "recall@5": 0.1386,
+      "mrr@5": 0.8467
+    }
+  }
+}

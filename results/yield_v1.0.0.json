@@ -1,0 +1,152 @@
+{
+  "version": "v1.0.0",
+  "dataset": {
+    "rows": 150942,
+    "districts": 299,
+    "states": 18,
+    "crops": 93,
+    "crop_years": [
+      1997,
+      2015
+    ]
+  },
+  "primary_split": {
+    "name": "grouped_by_district",
+    "why": "A random row split leaks: neighbouring districts share weather and soil, so held-out rows are near-duplicates of training rows. Grouping by district measures generalisation to unseen geography.",
+    "metrics": {
+      "mae": 1.3046,
+      "rmse": 3.2338,
+      "r2": 0.8246,
+      "mape": 77.229,
+      "bias": 0.066,
+      "interval_coverage": 0.8428,
+      "interval_half_width": 1.7027,
+      "nominal_coverage": 0.85,
+      "split": "grouped_by_district",
+      "n_train": 120861,
+      "n_test": 30081,
+      "n_train_districts": 239,
+      "n_test_districts": 60,
+      "per_crop": {
+        "Rice": {
+          "n": 1885,
+          "mae": 0.6583,
+          "bias": 0.0573
+        },
+        "Maize": {
+          "n": 1756,
+          "mae": 0.8584,
+          "bias": 0.1832
+        },
+        "Urad": {
+          "n": 1472,
+          "mae": 0.2081,
+          "bias": -0.0078
+        },
+        "Moong(Green Gram)": {
+          "n": 1461,
+          "mae": 0.1885,
+          "bias": 0.0126
+        },
+        "Sesamum": {
+          "n": 1247,
+          "mae": 0.2198,
+          "bias": 0.0264
+        },
+        "Groundnut": {
+          "n": 1207,
+          "mae": 0.4218,
+          "bias": -0.0862
+        },
+        "Arhar/Tur": {
+          "n": 906,
+          "mae": 0.2926,
+          "bias": -0.0029
+        },
+        "Rapeseed &Mustard": {
+          "n": 905,
+          "mae": 0.346,
+          "bias": 0.0953
+        },
+        "Wheat": {
+          "n": 875,
+          "mae": 0.5995,
+          "bias": 0.013
+        },
+        "Onion": {
+          "n": 873,
+          "mae": 4.1136,
+          "bias": 0.9202
+        },
+        "Gram": {
+          "n": 859,
+          "mae": 0.2697,
+          "bias": 0.092
+        },
+        "Potato": {
+          "n": 848,
+          "mae": 4.6536,
+          "bias": 0.0912
+        },
+        "Jowar": {
+          "n": 837,
+          "mae": 0.3992,
+          "bias": 0.06
+        },
+        "Dry chillies": {
+          "n": 782,
+          "mae": 0.7061,
+          "bias": 0.038
+        },
+        "Sunflower": {
+          "n": 775,
+          "mae": 0.4179,
+          "bias": -0.0419
+        }
+      }
+    }
+  },
+  "secondary_split": {
+    "name": "temporal_holdout_2013-2015",
+    "metrics": {
+      "mae": 1.1432,
+      "rmse": 2.7144,
+      "r2": 0.88,
+      "mape": 52.616,
+      "bias": -0.316,
+      "interval_coverage": 0.8478,
+      "split": "temporal_holdout_2013-2015",
+      "n_test": 16271
+    }
+  },
+  "feature_importance": {
+    "crop_mean_yield": 47131972.965,
+    "lat": 3604103.853,
+    "lon": 3128462.33,
+    "area_ha": 2949899.746,
+    "sow_month_cos": 1107668.844,
+    "season_rabi": 631684.411,
+    "sow_month_sin": 395192.485,
+    "season_whole_year": 356199.228,
+    "season_summer": 94784.734,
+    "season_kharif": 49298.141,
+    "w_temp_min": 43714.481,
+    "w_radiation_sum": 37466.916,
+    "crop_other": 35464.501,
+    "w_temp_max": 29959.299,
+    "season_winter": 28882.037,
+    "w_et0_sum": 27321.712,
+    "w_humidity_mean": 26349.559,
+    "w_gdd": 20841.264,
+    "w_precip_sum": 20393.585,
+    "w_precip_days": 19748.285
+  },
+  "conformal": {
+    "alpha": 0.15,
+    "nominal_coverage": 0.85,
+    "half_width": 1.7027244982441578,
+    "method": "split conformal on absolute residuals, finite-sample correction q = ceil((n+1)(1-alpha))/n",
+    "guarantee": "marginal coverage under exchangeability of calibration and test data; not a per-point guarantee"
+  },
+  "artifact": "artifacts/yield_lgbm/v1.0.0.joblib"
+}

@@ -1,0 +1,17 @@
+# Dhenu - development and test dependencies
+#
+# Install on top of the runtime set:
+#
+#   pip install -r requirements.txt -r requirements-dev.txt
+#
+# Then run the suite from the backend directory:
+#
+#   cd backend && python -m pytest -q
+#
+# The suite (110 tests) exercises the classifier, the calibration and
+# abstention gates, Grad-CAM persistence, the yield pipeline and its
+# conformal intervals, the retrieval index, the scheme rule engine, the
+# WhatsApp language router, auth/role guards and the serving contract
+# between the training code and the API.
+pytest>=8,<10
+pytest-asyncio>=0.23,<2

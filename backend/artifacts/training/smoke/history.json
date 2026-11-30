@@ -1,0 +1,12 @@
+[
+  {
+    "epoch": 0,
+    "train_loss": 3.3603,
+    "val_macro_f1": 0.2002,
+    "val_acc": 0.2475,
+    "golden_macro_f1": 0.1936,
+    "golden_acc": 0.24,
+    "golden_ece": 0.1573,
+    "minutes": 1.3
+  }
+]

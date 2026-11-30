@@ -1,0 +1,2 @@
+{"image_path": "data/plantvillage/Apple___Apple_scab/0a0b6f1e-1f0e-4c1c-9f4a-1c5e8d2f3a11.JPG", "label_id": 0, "probs": [0.91, 0.04, 0.02, 0.01, 0.01, 0.01], "source": "plantvillage_test"}
+{"image_path": "data/plantvillage/Tomato___Tomato_mosaic_virus/0b2c7d4a-2f1d-4b3e-8a5c-9d6f0e3b4c22.JPG", "label_id": 17, "probs": [0.02, 0.01, 0.02, 0.01, 0.03, 0.91], "source": "plantvillage_test"}

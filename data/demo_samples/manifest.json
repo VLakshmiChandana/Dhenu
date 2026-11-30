@@ -1,0 +1,86 @@
+{
+  "Apple___Apple_scab": {
+    "file": "data/demo_samples/Apple___Apple_scab/Apple___Apple_scab_demo.jpg",
+    "bytes": 9616,
+    "confidence": 0.9928,
+    "severity": "moderate",
+    "source": "PlantVillage (Mohanty et al., 2016)"
+  },
+  "Corn_(maize)___Common_rust_": {
+    "file": "data/demo_samples/Corn_(maize)___Common_rust_/Corn_(maize)___Common_rust__demo.jpg",
+    "bytes": 13847,
+    "confidence": 0.9878,
+    "severity": "moderate",
+    "source": "PlantVillage (Mohanty et al., 2016)"
+  },
+  "Potato___Early_blight": {
+    "file": "data/demo_samples/Potato___Early_blight/Potato___Early_blight_demo.jpg",
+    "bytes": 19289,
+    "confidence": 0.9989,
+    "severity": "moderate",
+    "source": "PlantVillage (Mohanty et al., 2016)"
+  },
+  "Tomato___Septoria_leaf_spot": {
+    "file": "data/demo_samples/Tomato___Septoria_leaf_spot/Tomato___Septoria_leaf_spot_demo.jpg",
+    "bytes": 26320,
+    "confidence": 0.998,
+    "severity": "moderate",
+    "source": "PlantVillage (Mohanty et al., 2016)"
+  },
+  "Grape___Black_rot": {
+    "file": "data/demo_samples/Grape___Black_rot/Grape___Black_rot_demo.jpg",
+    "bytes": 16220,
+    "confidence": 0.9926,
+    "severity": "high",
+    "source": "PlantVillage (Mohanty et al., 2016)"
+  },
+  "Pepper,_bell___Bacterial_spot": {
+    "file": "data/demo_samples/Pepper,_bell___Bacterial_spot/Pepper,_bell___Bacterial_spot_demo.jpg",
+    "bytes": 16486,
+    "confidence": 0.9877,
+    "severity": "moderate",
+    "source": "PlantVillage (Mohanty et al., 2016)"
+  },
+  "Tomato___Tomato_mosaic_virus": {
+    "file": "data/demo_samples/Tomato___Tomato_mosaic_virus/Tomato___Tomato_mosaic_virus_demo.jpg",
+    "bytes": 15676,
+    "confidence": 0.9998,
+    "severity": "critical",
+    "source": "PlantVillage (Mohanty et al., 2016)"
+  },
+  "Strawberry___Leaf_scorch": {
+    "file": "data/demo_samples/Strawberry___Leaf_scorch/Strawberry___Leaf_scorch_demo.jpg",
+    "bytes": 19275,
+    "confidence": 0.9612,
+    "severity": "moderate",
+    "source": "PlantVillage (Mohanty et al., 2016)"
+  },
+  "Tomato___Early_blight": {
+    "file": "data/demo_samples/Tomato___Early_blight/Tomato___Early_blight_demo.jpg",
+    "bytes": 12076,
+    "confidence": 0.9975,
+    "severity": "moderate",
+    "source": "PlantVillage (Mohanty et al., 2016)"
+  },
+  "Tomato___Bacterial_spot": {
+    "file": "data/demo_samples/Tomato___Bacterial_spot/Tomato___Bacterial_spot_demo.jpg",
+    "bytes": 11575,
+    "confidence": 0.9971,
+    "severity": "moderate",
+    "source": "PlantVillage (Mohanty et al., 2016)"
+  },
+  "Corn_(maize)___Northern_Leaf_Blight": {
+    "file": "data/demo_samples/Corn_(maize)___Northern_Leaf_Blight/Corn_(maize)___Northern_Leaf_Blight_demo.jpg",
+    "bytes": 15643,
+    "confidence": 0.995,
+    "severity": "high",
+    "source": "PlantVillage (Mohanty et al., 2016)"
+  },
+  "Potato___Late_blight": {
+    "file": "data/demo_samples/Potato___Late_blight/Potato___Late_blight_demo.jpg",
+    "bytes": 19399,
+    "confidence": 0.9899,
+    "severity": "critical",
+    "source": "PlantVillage (Mohanty et al., 2016)"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "crop_production": {
+    "url": "https://raw.githubusercontent.com/surajs2005/-Crop-Production-in-India-project-/HEAD/crop_production.csv",
+    "sha256": "f405be381fccef115c39a179447b6aafff92c864dae77288b7e92df4b367df3c",
+    "bytes": 16200411
+  },
+  "districts_geojson": {
+    "url": "https://raw.githubusercontent.com/yashveeeeeeer/india-geodata/HEAD/docs/maps/data/districts.topo.json",
+    "sha256": "21732385a41eda1421dd16db025d6773c33acaebf40a7fd1c5b027264105a510",
+    "bytes": 1003801
+  },
+  "open_meteo_archive": {
+    "url": "https://archive-api.open-meteo.com/v1/archive",
+    "variables": [
+      "temperature_2m_max",
+      "temperature_2m_min",
+      "temperature_2m_mean",
+      "precipitation_sum",
+      "relative_humidity_2m_mean",
+      "shortwave_radiation_sum",
+      "et0_fao_evapotranspiration",
+      "wind_speed_10m_max"
+    ],
+    "coverage": "1996-2016",
+    "note": "ERA5 reanalysis daily series (Open-Meteo archive API)"
+  }
+}

@@ -1,0 +1,33 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+node_modules/
+dist/
+build/
+coverage/
+out/
+target/
+data/plantvillage/
+data/yield/raw/
+data/raw/plantvillage/
+*.log
+*.db
+*.sqlite*
+*.tmp
+*.bak
+.env.local
+.env.*.local
+.DS_Store
+
+# NOTE: the trained artefacts and the published metrics are deliberately
+# tracked. `backend/artifacts/` holds the disease model (model.pt, model.onnx),
+# the LightGBM yield model and the registry; `artifacts/index/` holds the
+# retrieval index and its encoder; `results/` holds the published metrics.
+# They are the evidence behind every number in the report, so they ship with
+# the project instead of being regenerated on every clone.

@@ -1,0 +1,536 @@
+{
+  "prod_index": {
+    "crop_disease_mobilenetv3": "v1.0.0",
+    "yield_lgbm": "v1.0.0"
+  },
+  "artifacts": [
+    {
+      "name": "crop_disease_mobilenetv3",
+      "version": "v1.0.0",
+      "stage": "prod",
+      "path": "artifacts/training/v1.0.0/model.pt",
+      "sha256": null,
+      "metrics": {
+        "golden": {
+          "n": 950,
+          "accuracy": 0.9863,
+          "macro_f1": 0.9862,
+          "ece_before_calibration": 0.0683,
+          "ece": 0.0204,
+          "temperature": 0.7231,
+          "per_class": [
+            {
+              "class_id": 0,
+              "precision": 1.0,
+              "recall": 0.92,
+              "f1": 0.9583,
+              "support": 25
+            },
+            {
+              "class_id": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 25
+            },
+            {
+              "class_id": 2,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 25
+            },
+            {
+              "class_id": 3,
+              "precision": 0.9259,
+              "recall": 1.0,
+              "f1": 0.9615,
+              "support": 25
+            },
+            {
+              "class_id": 4,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 25
+            },
+            {
+              "class_id": 5,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 25
+            },
+            {
+              "class_id": 6,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 25
+            },
+            {
+              "class_id": 7,
+              "precision": 0.8333,
+              "recall": 1.0,
+              "f1": 0.9091,
+              "support": 25
+            },
+            {
+              "class_id": 8,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 25
+            },
+            {
+              "class_id": 9,
+              "precision": 1.0,
+              "recall": 0.8,
+              "f1": 0.8889,
+              "support": 25
+            },
+            {
+              "class_id": 10,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 25
+            },
+            {
+              "class_id": 11,
+              "precision": 1.0,
+              "recall": 0.96,
+              "f1": 0.9796,
+              "support": 25
+            },
+            {
+              "class_id": 12,
+              "precision": 0.9615,
+              "recall": 1.0,
+              "f1": 0.9804,
+              "support": 25
+            },
+            {
+              "class_id": 13,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 25
+            },
+            {
+              "class_id": 14,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 25
+            },
+            {
+              "class_id": 15,
+              "precision": 0.9615,
+              "recall": 1.0,
+              "f1": 0.9804,
+              "support": 25
+            },
+            {
+              "class_id": 16,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 25
+            },
+            {
+              "class_id": 17,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 25
+            },
+            {
+              "class_id": 18,
+              "precision": 1.0,
+              "recall": 0.92,
+              "f1": 0.9583,
+              "support": 25
+            },
+            {
+              "class_id": 19,
+              "precision": 0.9615,
+              "recall": 1.0,
+              "f1": 0.9804,
+              "support": 25
+            },
+            {
+              "class_id": 20,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 25
+            },
+            {
+              "class_id": 21,
+              "precision": 1.0,
+              "recall": 0.96,
+              "f1": 0.9796,
+              "support": 25
+            },
+            {
+              "class_id": 22,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 25
+            },
+            {
+              "class_id": 23,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 25
+            },
+            {
+              "class_id": 24,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 25
+            },
+            {
+              "class_id": 25,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 25
+            },
+            {
+              "class_id": 26,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 25
+            },
+            {
+              "class_id": 27,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 25
+            },
+            {
+              "class_id": 28,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 25
+            },
+            {
+              "class_id": 29,
+              "precision": 0.9583,
+              "recall": 0.92,
+              "f1": 0.9388,
+              "support": 25
+            },
+            {
+              "class_id": 30,
+              "precision": 0.9615,
+              "recall": 1.0,
+              "f1": 0.9804,
+              "support": 25
+            },
+            {
+              "class_id": 31,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 25
+            },
+            {
+              "class_id": 32,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 25
+            },
+            {
+              "class_id": 33,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 25
+            },
+            {
+              "class_id": 34,
+              "precision": 0.9615,
+              "recall": 1.0,
+              "f1": 0.9804,
+              "support": 25
+            },
+            {
+              "class_id": 35,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 25
+            },
+            {
+              "class_id": 36,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 25
+            },
+            {
+              "class_id": 37,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 25
+            }
+          ],
+          "risk_coverage": [
+            {
+              "threshold": 0.1,
+              "coverage": 1.0,
+              "accuracy": 0.9863,
+              "error": 0.0137
+            },
+            {
+              "threshold": 0.15,
+              "coverage": 1.0,
+              "accuracy": 0.9863,
+              "error": 0.0137
+            },
+            {
+              "threshold": 0.2,
+              "coverage": 1.0,
+              "accuracy": 0.9863,
+              "error": 0.0137
+            },
+            {
+              "threshold": 0.25,
+              "coverage": 1.0,
+              "accuracy": 0.9863,
+              "error": 0.0137
+            },
+            {
+              "threshold": 0.3,
+              "coverage": 0.9989,
+              "accuracy": 0.9863,
+              "error": 0.0137
+            },
+            {
+              "threshold": 0.35,
+              "coverage": 0.9989,
+              "accuracy": 0.9863,
+              "error": 0.0137
+            },
+            {
+              "threshold": 0.4,
+              "coverage": 0.9989,
+              "accuracy": 0.9863,
+              "error": 0.0137
+            },
+            {
+              "threshold": 0.45,
+              "coverage": 0.9968,
+              "accuracy": 0.9884,
+              "error": 0.0116
+            },
+            {
+              "threshold": 0.5,
+              "coverage": 0.9916,
+              "accuracy": 0.9883,
+              "error": 0.0117
+            },
+            {
+              "threshold": 0.55,
+              "coverage": 0.9832,
+              "accuracy": 0.9904,
+              "error": 0.0096
+            },
+            {
+              "threshold": 0.6,
+              "coverage": 0.9811,
+              "accuracy": 0.9925,
+              "error": 0.0075
+            },
+            {
+              "threshold": 0.65,
+              "coverage": 0.9747,
+              "accuracy": 0.9935,
+              "error": 0.0065
+            },
+            {
+              "threshold": 0.7,
+              "coverage": 0.9726,
+              "accuracy": 0.9946,
+              "error": 0.0054
+            },
+            {
+              "threshold": 0.75,
+              "coverage": 0.9663,
+              "accuracy": 0.9956,
+              "error": 0.0044
+            },
+            {
+              "threshold": 0.8,
+              "coverage": 0.9621,
+              "accuracy": 0.9956,
+              "error": 0.0044
+            },
+            {
+              "threshold": 0.85,
+              "coverage": 0.9568,
+              "accuracy": 0.9956,
+              "error": 0.0044
+            },
+            {
+              "threshold": 0.9,
+              "coverage": 0.9474,
+              "accuracy": 0.9978,
+              "error": 0.0022
+            },
+            {
+              "threshold": 0.95,
+              "coverage": 0.92,
+              "accuracy": 1.0,
+              "error": 0.0
+            }
+          ],
+          "coverage_at_0.55": 0.9832,
+          "accuracy_at_0.55": 0.9904
+        },
+        "history": [
+          {
+            "epoch": 4,
+            "train_loss": 0.5737,
+            "val_macro_f1": 0.9197,
+            "val_acc": 0.9497,
+            "golden_macro_f1": 0.9448,
+            "golden_acc": 0.9474,
+            "golden_ece": 0.0571,
+            "minutes": 25.4
+          },
+          {
+            "epoch": 5,
+            "train_loss": 0.5571,
+            "val_macro_f1": 0.9651,
+            "val_acc": 0.9776,
+            "golden_macro_f1": 0.9725,
+            "golden_acc": 0.9726,
+            "golden_ece": 0.0561,
+            "minutes": 36.1
+          },
+          {
+            "epoch": 6,
+            "train_loss": 0.5453,
+            "val_macro_f1": 0.9685,
+            "val_acc": 0.9833,
+            "golden_macro_f1": 0.9768,
+            "golden_acc": 0.9768,
+            "golden_ece": 0.0497,
+            "minutes": 46.7
+          }
+        ]
+      }
+    },
+    {
+      "name": "yield_lgbm",
+      "version": "v1.0.0",
+      "stage": "prod",
+      "path": "artifacts/yield_lgbm/v1.0.0.joblib",
+      "sha256": null,
+      "metrics": {
+        "mae": 1.3046,
+        "rmse": 3.2338,
+        "r2": 0.8246,
+        "mape": 77.229,
+        "bias": 0.066,
+        "interval_coverage": 0.8428,
+        "interval_half_width": 1.7027,
+        "nominal_coverage": 0.85,
+        "split": "grouped_by_district",
+        "n_train": 120861,
+        "n_test": 30081,
+        "n_train_districts": 239,
+        "n_test_districts": 60,
+        "per_crop": {
+          "Rice": {
+            "n": 1885,
+            "mae": 0.6583,
+            "bias": 0.0573
+          },
+          "Maize": {
+            "n": 1756,
+            "mae": 0.8584,
+            "bias": 0.1832
+          },
+          "Urad": {
+            "n": 1472,
+            "mae": 0.2081,
+            "bias": -0.0078
+          },
+          "Moong(Green Gram)": {
+            "n": 1461,
+            "mae": 0.1885,
+            "bias": 0.0126
+          },
+          "Sesamum": {
+            "n": 1247,
+            "mae": 0.2198,
+            "bias": 0.0264
+          },
+          "Groundnut": {
+            "n": 1207,
+            "mae": 0.4218,
+            "bias": -0.0862
+          },
+          "Arhar/Tur": {
+            "n": 906,
+            "mae": 0.2926,
+            "bias": -0.0029
+          },
+          "Rapeseed &Mustard": {
+            "n": 905,
+            "mae": 0.346,
+            "bias": 0.0953
+          },
+          "Wheat": {
+            "n": 875,
+            "mae": 0.5995,
+            "bias": 0.013
+          },
+          "Onion": {
+            "n": 873,
+            "mae": 4.1136,
+            "bias": 0.9202
+          },
+          "Gram": {
+            "n": 859,
+            "mae": 0.2697,
+            "bias": 0.092
+          },
+          "Potato": {
+            "n": 848,
+            "mae": 4.6536,
+            "bias": 0.0912
+          },
+          "Jowar": {
+            "n": 837,
+            "mae": 0.3992,
+            "bias": 0.06
+          },
+          "Dry chillies": {
+            "n": 782,
+            "mae": 0.7061,
+            "bias": 0.038
+          },
+          "Sunflower": {
+            "n": 775,
+            "mae": 0.4179,
+            "bias": -0.0419
+          }
+        }
+      }
+    }
+  ]
+}

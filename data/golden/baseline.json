@@ -1,0 +1,24 @@
+{
+  "version": "baseline-v0",
+  "n_classes": 38,
+  "notes": "Recorded baseline for the CI quality gate. Replace the metrics below with the numbers produced by your own first training run (app/ml/training/train_disease.py writes them to results/). The gate compares a candidate model against THIS file.",
+  "metrics": {
+    "macro_f1": 0.78,
+    "ece": 0.09
+  },
+  "thresholds": {
+    "min_macro_f1": 0.70,
+    "max_ece": 0.12
+  },
+  "yield": {
+    "mae_t_ha": 0.62,
+    "rmse_t_ha": 0.88,
+    "r2": 0.61,
+    "interval_coverage": 0.87
+  },
+  "retrieval": {
+    "recall_at_5": 0.74,
+    "mrr_at_5": 0.61,
+    "ndcg_at_5": 0.58
+  }
+}
